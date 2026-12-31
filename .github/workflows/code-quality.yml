@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
 
       - name: Report Checkstyle results
-        uses: jwgmeligmeyling/checkstyle-github-action@master
+        uses: jwgmeligmeyling/checkstyle-github-action@a12be500c097a5cedab881d4785ef9b4a4d3ee6a # master
         # GITHUB_TOKEN is read-only for PRs from forks, so this reporting step
         # cannot create a check run there ("Resource not accessible by
         # integration"). Skip it for fork PRs and never let it fail the job.
